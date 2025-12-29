@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <h1 class="logo">Portfolio</h1>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button id="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+            <button id="theme-toggle" aria-label="Toggle Dark Mode">🌙</button>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="section">
+        <div class="home-container">
+            <div class="home-text">
+        
+                <p class="tagline">Ms.Janel Faith Pogado</p>
+                <p class="bio">“Turning ideas into solutions through technology, I journey as an IT student exploring the endless paths of innovation.”.</p>
+                <p>BSIT-2A</p>
+            </div>
+            <div class="home-image">
+                <img src="photo/PC1.jpg" alt="PC1" class="profile-photo">
+                <h1 class="below-photo">Meet me as I grow into your future IT professional.</h1>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2>About Janel</h2>
+           
+            <p>Hi, I’m Janel Faith, a 19-year-old student who believes in God and tries to live with faith every day. I keep my life simple and always trust that God has a plan for me. My faith helps me stay strong, hopeful, and positive in all situations. God is very important in my life. I believe that He guides me, gives me strength,and helps me face challenges. Through prayer and trust in Him, I learn to be patient and grateful for every blessing I receive. My family is also a big part of who I am. They support, guide, and inspire me to do my best. With God and my family by my side, I feel motivated to grow, learn, and reach my dreams.  </p>
+             <p>Driven by curiosity and a love for technology, I am an IT student who enjoys turning ideas into smart, user-friendly digital solutions. My journey began with simple questions about how systems work, and it continues through hands-on learning and constant exploration of new tools to build practical solutions that make a real-world impact.
+
+</p>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <div class="container">
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Programming Languages</h3>
+                    <ul>
+                        <li tabindex="0">HTML/CSS</li>
+                        <li tabindex="0">JavaScript</li>
+                        <li tabindex="0">Python</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Soft Skills</h3>
+                    <ul>
+                        <li tabindex="0">Teamwork</li>
+                        <li tabindex="0">Communication</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Tools</h3>
+                    <ul>
+                        <li tabindex="0">Git</li>
+                        <li tabindex="0">VSCode</li>
+                        <li tabindex="0">Linux</li>
+                        <li tabindex="0">Docker</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Technical Areas</h3>
+                    <ul>
+                        <li tabindex="0">Web Development</li>
+                        <li tabindex="0">Networking</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2>Projects</h2>
+            <div class="projects-grid">
+                <div class="projects-grid">
+                    <img src="photo/P2.jpg" alt="P2" class="project-thumbnail">
+                    <h3>LOGIN FORM</h3>
+                    <p>A login form is a secure interface that lets users access a system by entering their username and password. It verifies identity to ensure only authorized users can enter, protecting data while providing easy and user-friendly access.</p>
+                    <p><strong>My Role:</strong> UI/UX Designer.</p>
+                    <p><strong>Tools/Languages:</strong> HTML, CSS, JavaScript.</p>
+                </div>
+                <div class="projects-grid">
+                    <img src="photo/P3.jpg" alt="P3" class="project-thumbnail">
+                    <h3>VIDEO REPORT</h3>
+                    <p>This video presentation provides a brief overview of the lesson, explaining the key concepts, important points, and examples to help viewers easily understand the topic.
+</p>
+                    <p><strong>My Role:</strong> Presenter.</p>
+                    <p><strong>Tools/Languages:</strong> Cellphone,CAPCUT.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2>Contact Me</h2>
+            <form id="contact-form">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+                
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+                
+                <button type="submit">Send Message</button>
+            </form>
+            <div class="contact-info">
+                <p>Email: <a href="mailto:@example.com">BANBAN@example.com</a></p>
+                <p>Social Media: 
+                    <a href="https://github.com/yourusername" target="_blank">GitHub</a> | 
+                    <a href="https://linkedin.com/in/yourprofile" target="_blank">LinkedIn</a>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Show-only navigation behavior
+        const navAnchors = document.querySelectorAll('a[href^="#"]');
+        const pageSections = document.querySelectorAll('section.section');
+
+        function setActiveLink(hash) {
+            navAnchors.forEach(a => {
+                a.classList.toggle('active', a.getAttribute('href') === '#'+hash);
+            });
+        }
+
+        function showSection(hash) {
+            pageSections.forEach(s => {
+                if (s.id === hash) {
+                    s.classList.remove('hidden');
+                    s.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                } else {
+                    s.classList.add('hidden');
+                }
+            });
+            setActiveLink(hash);
+            history.replaceState(null, '', '#'+hash);
+        }
+
+        navAnchors.forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = this.getAttribute('href').slice(1);
+                showSection(target);
+                // If mobile menu is open, close it after navigation
+                const navLinksEl = document.querySelector('#navbar .nav-links');
+                const menuToggleEl = document.getElementById('menu-toggle');
+                if (navLinksEl && navLinksEl.classList.contains('open')) {
+                    navLinksEl.classList.remove('open');
+                    if (menuToggleEl) menuToggleEl.setAttribute('aria-expanded', 'false');
+                }
+            });
+        });
+
+        // On load, show section based on hash or default to 'home'
+        document.addEventListener('DOMContentLoaded', () => {
+            const initHash = location.hash ? location.hash.slice(1) : 'home';
+            const valid = document.getElementById(initHash);
+            if (valid) showSection(initHash);
+            else showSection('home');
+        });
+
+        // Dark/Light Mode Toggle with localStorage
+        const themeToggle = document.getElementById('theme-toggle');
+        const body = document.body;
+
+        // Load saved theme
+        const savedTheme = localStorage.getItem('theme');
+        if (savedTheme === 'dark') {
+            body.classList.add('dark-mode');
+            themeToggle.textContent = '☀️';
+        }
+
+        // Toggle theme
+        themeToggle.addEventListener('click', () => {
+            body.classList.toggle('dark-mode');
+            const isDark = body.classList.contains('dark-mode');
+            themeToggle.textContent = isDark ? '☀️' : '🌙';
+            localStorage.setItem('theme', isDark ? 'dark' : 'light');
+        });
+
+        // Mobile nav/menu toggle
+        const menuToggle = document.getElementById('menu-toggle');
+        const navLinksEl = document.querySelector('#navbar .nav-links');
+        if (menuToggle && navLinksEl) {
+            menuToggle.addEventListener('click', () => {
+                const opened = navLinksEl.classList.toggle('open');
+                menuToggle.setAttribute('aria-expanded', opened);
+            });
+        }
+
+        // Contact form submission (demo: logs to console)
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const formData = new FormData(this);
+            console.log('Form submitted:', Object.fromEntries(formData));
+            alert('Message sent! (Demo only)');
+        });
+    </script>
+</body>
+</html>
